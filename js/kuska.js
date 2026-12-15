@@ -1,21 +1,9 @@
-/* ==========================================================
-   kuska.js
-   Funciones de la página que tienda.js no hace:
-   1. Total del carrito en el encabezado.
-   2. Compatibilidad en tienda.html (tienda.js solo la pinta en el carrito).
-   3. Menú del celular.
-   4. Filtros y búsqueda de la tienda.
-   5. Encabezado fijo, aparición al hacer scroll y cifras animadas.
-   ========================================================== */
-
 document.documentElement.classList.add("con-js");
 
-// Lee el carrito que guarda tienda.js
 function leerCarrito() {
   return JSON.parse(localStorage.getItem("tienda_carrito") || "[]");
 }
 
-// 1. Total en el encabezado
 function mostrarTotal() {
   var total = 0;
   leerCarrito().forEach(function (p) {
@@ -26,7 +14,6 @@ function mostrarTotal() {
   });
 }
 
-// 2. Compatibilidad fuera del carrito
 function mostrarCompatibilidad() {
   var caja = document.querySelector("#compatibilidad");
   if (!caja || document.querySelector("#carrito-lista")) return;
@@ -54,7 +41,6 @@ function mostrarCompatibilidad() {
   caja.innerHTML = html;
 }
 
-// 3. Menú del celular
 function prepararMenu() {
   var boton = document.querySelector(".boton-menu");
   var menu = document.querySelector(".menu");
@@ -71,13 +57,11 @@ function prepararMenu() {
   boton.addEventListener("click", function () {
     cambiar(!menu.classList.contains("abierto"));
   });
-  // Al elegir un enlace se cierra el menú
   menu.querySelectorAll("a").forEach(function (a) {
     a.addEventListener("click", function () { cambiar(false); });
   });
 }
 
-// 4. Filtros y búsqueda de la tienda
 function prepararFiltros() {
   var botones = document.querySelectorAll(".filtro");
   var resultado = document.querySelector("#resultado");
@@ -101,7 +85,6 @@ function prepararFiltros() {
     });
   });
 
-  // Búsqueda desde el encabezado: tienda.html?q=texto
   var q = new URLSearchParams(location.search).get("q");
   if (q) {
     q = q.trim().toLowerCase();
@@ -119,7 +102,6 @@ function prepararFiltros() {
   }
 }
 
-// 5a. Encabezado con borde al bajar
 function prepararEncabezado() {
   var enc = document.querySelector(".encabezado");
   if (!enc) return;
@@ -128,7 +110,6 @@ function prepararEncabezado() {
   revisar();
 }
 
-// 5b. Aparecer al hacer scroll (por grupos, uno tras otro)
 function prepararAparecer() {
   var elementos = document.querySelectorAll(".titulo-seccion, .perfil, .categorias li, .producto, .preguntas, .cita, .caja, .cifras li, .contactos li, .grupo-titulo, .texto-largo, .historia > div:first-child, .llamada .contenedor > div, .mapa");
   if (!("IntersectionObserver" in window)) return;
@@ -142,14 +123,12 @@ function prepararAparecer() {
       demora = Math.min(demora + 0.08, 0.4);
       e.target.classList.add("visible");
       observador.unobserve(e.target);
-      // quitar la demora para que el hover responda rápido
       setTimeout(function () { e.target.style.transitionDelay = ""; }, 1200);
     });
   }, { threshold: 0.12 });
   elementos.forEach(function (el) { observador.observe(el); });
 }
 
-// 5c. Cifras que cuentan desde cero (nosotros.html)
 function prepararCifras() {
   var cifras = document.querySelectorAll(".cifras strong");
   if (!cifras.length || !("IntersectionObserver" in window)) return;
@@ -177,7 +156,6 @@ function prepararCifras() {
   cifras.forEach(function (c) { observador.observe(c); });
 }
 
-// Al cargar la página
 document.addEventListener("DOMContentLoaded", function () {
   mostrarTotal();
   mostrarCompatibilidad();
@@ -188,14 +166,12 @@ document.addEventListener("DOMContentLoaded", function () {
   prepararCifras();
 });
 
-// Después de cada clic o envío (se espera a que tienda.js guarde)
 document.addEventListener("click", function () {
   setTimeout(function () { mostrarTotal(); mostrarCompatibilidad(); }, 0);
 });
 document.addEventListener("submit", function () {
   setTimeout(mostrarTotal, 0);
 });
-// Si el carrito cambia en otra pestaña
 window.addEventListener("storage", function () {
   mostrarTotal();
   mostrarCompatibilidad();

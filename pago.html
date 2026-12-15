@@ -6,27 +6,24 @@
   <title>Pago | KUSKA</title>
   <meta name="description" content="Pago simulado con Yape, Plin o Visa.">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
-  <!-- Fuentes: Fraunces y IBM Plex Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/estilos.css?v=2">
+  <link rel="stylesheet" href="css/estilos.css?v=3">
 </head>
 <body data-requiere-sesion>
 
-  <!-- Barra superior -->
   <div class="barra">
     <div class="contenedor">
-      <p>Envíos a Ilo, Moquegua y Tacna</p>
       <p class="barra-horario"><img src="img/iconos/reloj-claro.svg" alt="" width="16" height="16"> Lun a vie 9:30 – 19:30 · Sáb 10:00 – 14:00</p>
       <p><img src="img/iconos/telefono-claro.svg" alt="" width="16" height="16"> <a href="tel:+51941239437">941 239 437</a></p>
+      <p><a href="contacto.html">Escríbenos</a></p>
     </div>
   </div>
 
-  <!-- Encabezado -->
   <header class="encabezado">
     <div class="contenedor">
-      <a class="logo" href="index.html"><img src="img/logo.svg" alt="KUSKA, tecnología en Ilo" width="182" height="50"></a>
+      <a class="logo" href="index.html"><img src="img/logo.svg?v=3" alt="KUSKA, tecnología en Ilo" width="182" height="50"></a>
 
       <form class="buscador" action="tienda.html" role="search">
         <label class="texto-oculto" for="buscar">Buscar productos</label>
@@ -52,7 +49,6 @@
     </div>
   </header>
 
-  <!-- Menú -->
   <nav class="menu" id="menu" aria-label="Principal">
     <div class="contenedor">
       <form class="buscador buscador-menu" action="tienda.html" role="search">
@@ -74,7 +70,6 @@
 
   <main>
 
-    <!-- Cabecera de la página -->
     <section class="cabecera">
       <div class="contenedor">
         <p class="etiqueta">Paso 2 de 2</p>
@@ -87,21 +82,17 @@
       <div class="contenedor dos-columnas">
 
         <div>
-          <!-- Confirmación (la escribe tienda.js) -->
           <div id="confirmacion" class="caja confirmacion" style="display:none"></div>
 
-          <!-- Formulario de pago -->
           <form id="form-pago" class="caja">
             <h2>Elige cómo pagar</h2>
 
-            <!-- Métodos -->
             <div class="metodos">
               <label><input type="radio" name="metodo" value="yape" checked> <img src="img/iconos/yape.png" alt="" width="32" height="32"> Yape</label>
               <label><input type="radio" name="metodo" value="plin"> <img src="img/iconos/plin.png" alt="" width="32" height="32"> Plin</label>
               <label><input type="radio" name="metodo" value="visa"> <span class="visa"><img src="img/iconos/visa.svg" alt="" width="50" height="16"></span> Visa</label>
             </div>
 
-            <!-- Yape -->
             <div id="panel-yape" class="panel">
               <img class="qr" src="img/qr-yape.svg" alt="QR referencial de Yape" width="160" height="160">
               <div>
@@ -110,7 +101,6 @@
               </div>
             </div>
 
-            <!-- Plin -->
             <div id="panel-plin" class="panel">
               <img class="qr" src="img/qr-plin.svg" alt="QR referencial de Plin" width="160" height="160">
               <div>
@@ -119,13 +109,11 @@
               </div>
             </div>
 
-            <!-- Código de operación (Yape y Plin) -->
             <p class="campo operacion">
               <label for="operacion">Código de operación</label>
               <input id="operacion" type="text" name="operacion" inputmode="numeric" placeholder="Ej. 104857">
             </p>
 
-            <!-- Visa -->
             <div id="panel-visa" class="panel panel-visa">
               <div class="tarjeta">
                 <img src="img/iconos/visa.svg" alt="" width="70" height="23">
@@ -150,7 +138,6 @@
           </form>
         </div>
 
-        <!-- Resumen -->
         <aside class="caja resumen">
           <h2>Tu pedido</h2>
           <p id="total-pago"></p>
@@ -162,19 +149,16 @@
 
   </main>
 
-  <!-- Pie de página -->
   <footer class="pie">
     <div class="contenedor">
       <p class="frase">Kuska quiere decir <em>juntos</em>. Así armamos cada equipo.</p>
 
       <div class="columnas">
-        <!-- Empresa -->
         <div>
-          <img class="logo-pie" src="img/logo-claro.svg" alt="KUSKA" width="182" height="50">
+          <img class="logo-pie" src="img/logo.svg?v=3" alt="KUSKA" width="182" height="50">
           <p>Componentes y monitores originales para estudiar, trabajar y crear. Tienda y servicio técnico en Ilo.</p>
         </div>
 
-        <!-- Enlaces -->
         <div>
           <h3>Navega</h3>
           <ul>
@@ -188,18 +172,16 @@
           </ul>
         </div>
 
-        <!-- Contacto -->
         <div>
           <h3>Contacto</h3>
           <ul class="datos">
-            <li><img src="img/iconos/ubicacion-claro.svg" alt="" width="18" height="18"> Calle Abtao 315, Cercado de Ilo (referencial)</li>
-            <li><img src="img/iconos/telefono-claro.svg" alt="" width="18" height="18"> <a href="tel:+51941239437">941 239 437</a></li>
-            <li><img src="img/iconos/correo-claro.svg" alt="" width="18" height="18"> <a href="mailto:Kuska2026@gmail.com">Kuska2026@gmail.com</a></li>
-            <li><img src="img/iconos/reloj-claro.svg" alt="" width="18" height="18"> Lun a vie 9:30 – 19:30 · Sáb 10:00 – 14:00</li>
+            <li><img src="img/iconos/ubicacion.svg" alt="" width="18" height="18"> Calle Abtao 315, Cercado de Ilo (referencial)</li>
+            <li><img src="img/iconos/telefono.svg" alt="" width="18" height="18"> <a href="tel:+51941239437">941 239 437</a></li>
+            <li><img src="img/iconos/correo.svg" alt="" width="18" height="18"> <a href="mailto:Kuska2026@gmail.com">Kuska2026@gmail.com</a></li>
+            <li><img src="img/iconos/calendario.svg" alt="" width="18" height="18"> Lun a vie 9:30 – 19:30 · Sáb 10:00 – 14:00</li>
           </ul>
         </div>
 
-        <!-- Medios de pago -->
         <div>
           <h3>Medios de pago</h3>
           <p class="pagos">
@@ -209,14 +191,6 @@
           </p>
           <p>Pagos simulados: la tienda es parte de un proyecto escolar.</p>
 
-          <!-- Redes sociales (activar cuando existan)
-          <h3>Síguenos</h3>
-          <p class="redes">
-            <a href="https://www.facebook.com/TU-PAGINA">Facebook</a>
-            <a href="https://www.instagram.com/TU-CUENTA">Instagram</a>
-            <a href="https://www.tiktok.com/@TU-CUENTA">TikTok</a>
-          </p>
-          -->
         </div>
       </div>
 
@@ -224,7 +198,6 @@
     </div>
   </footer>
 
-  <!-- Scripts -->
   <script src="js/kuska.js"></script>
   <script src="tienda.js"></script>
 </body>

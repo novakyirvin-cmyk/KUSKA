@@ -1,11 +1,3 @@
-/* ==========================================================
-   KUSKA · Hoja de estilos
-   Colores: papel, tinta, cobalto y amarillo
-   Fuentes: Fraunces (títulos) e IBM Plex Sans (textos)
-   Puntos de quiebre: 992 px (tablet) y 600 px (celular)
-   ========================================================== */
-
-/* ---------- 1. Variables ---------- */
 :root {
   --papel: #F4F1EA;
   --papel-oscuro: #EAE5DA;
@@ -22,7 +14,6 @@
   --sans: "IBM Plex Sans", Arial, sans-serif;
 }
 
-/* ---------- 2. Base ---------- */
 * { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; scroll-padding-top: 96px; }
@@ -75,7 +66,6 @@ p { margin: 0 0 16px; }
   white-space: nowrap;
 }
 
-/* Etiqueta pequeña con línea antes */
 .etiqueta {
   display: flex;
   align-items: center;
@@ -94,7 +84,6 @@ p { margin: 0 0 16px; }
   background: currentColor;
 }
 
-/* ---------- 3. Botones (alto 44 px) ---------- */
 .boton {
   display: inline-flex;
   align-items: center;
@@ -127,7 +116,6 @@ p { margin: 0 0 16px; }
 
 :focus-visible { outline: 2px solid var(--cobalto); outline-offset: 2px; }
 
-/* ---------- 4. Barra superior (40 px) ---------- */
 .barra {
   height: 40px;
   background: var(--tinta);
@@ -148,7 +136,6 @@ p { margin: 0 0 16px; }
   gap: 8px;
 }
 
-/* ---------- 5. Encabezado (80 px) ---------- */
 .encabezado {
   position: sticky;
   top: 0;
@@ -258,7 +245,6 @@ p { margin: 0 0 16px; }
   place-items: center;
 }
 
-/* ---------- 6. Menú (48 px) ---------- */
 .menu {
   height: 48px;
   border-top: 1px solid var(--linea);
@@ -309,9 +295,7 @@ p { margin: 0 0 16px; }
   color: var(--gris);
 }
 
-/* ---------- 7. Banner (1200 x 400) ---------- */
 .banner {
-  /* el fondo continúa el papel a la izquierda y el cobalto a la derecha */
   background: linear-gradient(to right, var(--papel) calc(50% + 40px), var(--cobalto) calc(50% + 40px));
 }
 .banner-contenido {
@@ -338,7 +322,6 @@ p { margin: 0 0 16px; }
   margin: 8px 0 0;
 }
 
-/* Entrada del banner */
 .banner-texto > * { animation: subir 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 .banner-texto > *:nth-child(2) { animation-delay: 0.1s; }
 .banner-texto > *:nth-child(3) { animation-delay: 0.2s; }
@@ -348,7 +331,6 @@ p { margin: 0 0 16px; }
   to { opacity: 1; transform: none; }
 }
 
-/* ---------- 8. Beneficios (80 px) ---------- */
 .beneficios {
   list-style: none;
   margin: 0;
@@ -369,7 +351,6 @@ p { margin: 0 0 16px; }
 .beneficios p { margin: 0; font-size: 14px; line-height: 1.4; color: var(--gris); }
 .beneficios strong { display: block; font-size: 16px; color: var(--tinta); font-weight: 600; }
 
-/* ---------- 9. Secciones ---------- */
 .seccion { padding: 88px 0; }
 .papel { background: var(--papel-oscuro); }
 
@@ -406,7 +387,6 @@ p { margin: 0 0 16px; }
 }
 .nota { font-size: 14px; color: var(--gris); margin: 12px 0 0; }
 
-/* ---------- 10. Perfiles (elegir por uso) ---------- */
 .perfiles {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -442,7 +422,6 @@ p { margin: 0 0 16px; }
 .perfil li a:hover { color: var(--cobalto); text-decoration: underline; }
 .perfil li span { color: var(--gris); white-space: nowrap; }
 
-/* ---------- 11. Categorías en mosaico ---------- */
 .categorias {
   list-style: none;
   margin: 0;
@@ -501,7 +480,6 @@ p { margin: 0 0 16px; }
 }
 .categorias .grande a:hover .foto { transform: rotate(-6deg) scale(1.04); }
 
-/* ---------- 12. Productos (tarjeta 270 px, foto 250 px) ---------- */
 .productos {
   display: grid;
   grid-template-columns: repeat(auto-fill, 270px);
@@ -571,10 +549,8 @@ p { margin: 0 0 16px; }
 .producto:has(.btn-agregar:disabled) .stock { color: var(--rojo); }
 .producto .boton { margin-top: 10px; width: 100%; }
 
-/* Producto resaltado al llegar desde un enlace */
 .producto:target { border-color: var(--cobalto); box-shadow: 0 0 0 3px rgba(39, 66, 212, 0.2); }
 
-/* ---------- 13. Preguntas frecuentes ---------- */
 .cita {
   margin: 32px 0 0;
   padding: 24px 0 0 24px;
@@ -602,7 +578,6 @@ p { margin: 0 0 16px; }
 .preguntas details[open] summary img { transform: rotate(45deg); }
 .preguntas details p { color: var(--gris); padding-right: 40px; }
 
-/* ---------- 14. Llamada a la acción ---------- */
 .llamada { background: var(--amarillo); padding: 64px 0; }
 .llamada .contenedor {
   display: grid;
@@ -614,7 +589,6 @@ p { margin: 0 0 16px; }
 .llamada h2 { margin: 0; }
 .llamada h2 em { color: var(--tinta); }
 
-/* ---------- 15. Pie de página (4 columnas) ---------- */
 .pie {
   background: var(--tinta);
   color: var(--papel);
@@ -668,7 +642,6 @@ p { margin: 0 0 16px; }
   font-size: 13px;
 }
 
-/* ---------- 16. Cabecera de páginas internas ---------- */
 .cabecera {
   position: relative;
   padding: 72px 0 64px;
@@ -678,7 +651,6 @@ p { margin: 0 0 16px; }
 }
 .cabecera h1 { max-width: 700px; }
 .cabecera p:last-child { max-width: 620px; color: var(--gris); margin: 0; }
-/* Círculo y cuadrado del logo como adorno */
 .cabecera::before,
 .cabecera::after {
   content: "";
@@ -707,7 +679,6 @@ p { margin: 0 0 16px; }
   to { transform: translate(-14px, 10px); }
 }
 
-/* ---------- 17. Tienda ---------- */
 .filtros {
   list-style: none;
   margin: 0 0 12px;
@@ -768,7 +739,6 @@ p { margin: 0 0 16px; }
 .grupo-titulo p { margin: 0; color: var(--gris); text-align: right; }
 .oculto { display: none; }
 
-/* ---------- 18. Carrito ---------- */
 .tabla-caja { min-width: 0; }
 .tabla {
   width: 100%;
@@ -827,7 +797,6 @@ p { margin: 0 0 16px; }
 .fila.total { font-family: var(--serif); font-size: 24px; border-bottom: 0; margin-bottom: 16px; }
 #total-pago { font-family: var(--serif); font-size: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--linea); margin: 0; }
 
-/* ---------- 19. Pago ---------- */
 .metodos {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -906,7 +875,6 @@ p { margin: 0 0 16px; }
 .campo input:focus,
 .campo textarea:focus { outline: none; border-color: var(--cobalto); box-shadow: 0 0 0 3px rgba(39, 66, 212, 0.15); }
 
-/* Con Visa se oculta el código de operación */
 #form-pago:has(input[value="visa"]:checked) .operacion { display: none; }
 
 .aviso-pago {
@@ -918,7 +886,6 @@ p { margin: 0 0 16px; }
   margin: 16px 0;
 }
 
-/* Mensajes de tienda.js */
 #msg-pago, #msg-login, #msg-registro, #msg-consulta { margin: 12px 0 0; font-weight: 500; }
 .ok { color: var(--verde); }
 .mal { color: var(--rojo); }
@@ -927,7 +894,6 @@ p { margin: 0 0 16px; }
 .confirmacion h2 { color: var(--verde); }
 .confirmacion a { color: var(--cobalto); font-weight: 500; }
 
-/* Aviso flotante que crea tienda.js */
 #aviso {
   background: var(--tinta) !important;
   color: var(--papel) !important;
@@ -937,12 +903,10 @@ p { margin: 0 0 16px; }
   box-shadow: 0 12px 30px rgba(22, 24, 29, 0.25);
 }
 
-/* ---------- 20. Cuenta ---------- */
 .centrada { max-width: 560px; margin: 0 auto; text-align: center; }
 .centrada .botones { justify-content: center; }
 form.caja > img { margin-bottom: 12px; }
 
-/* ---------- 21. Nosotros ---------- */
 .historia { display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; }
 .texto-largo p { color: var(--gris); }
 .texto-largo .destacado {
@@ -990,7 +954,6 @@ main .datos { list-style: none; padding: 0; margin: 0; }
   filter: grayscale(0.7) contrast(1.05);
 }
 
-/* ---------- 22. Contacto ---------- */
 .contactos { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--tinta); }
 .contactos li {
   display: flex;
@@ -1002,7 +965,6 @@ main .datos { list-style: none; padding: 0; margin: 0; }
 .contactos h3 { font-size: 18px; margin-bottom: 4px; }
 .contactos p { margin: 0; color: var(--gris); }
 
-/* ---------- 23. Aparecer al hacer scroll ---------- */
 .con-js .aparecer { transition: opacity 0.7s, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), border-color 0.3s; }
 .con-js .aparecer:not(.visible) { opacity: 0; transform: translateY(28px); }
 
@@ -1011,9 +973,119 @@ main .datos { list-style: none; padding: 0; margin: 0; }
   .con-js .aparecer { opacity: 1; transform: none; }
 }
 
-/* ==========================================================
-   Tablet: hasta 992 px
-   ========================================================== */
+.barra { background: var(--cobalto); color: var(--blanco); }
+.barra .contenedor { justify-content: center; gap: 0; }
+.barra p + p::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  margin: 0 18px;
+  border-radius: 50%;
+  background: var(--amarillo);
+}
+.barra a { color: var(--blanco); text-decoration: none; font-weight: 600; }
+.barra a:hover { color: var(--amarillo); }
+
+.encabezado .contenedor {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 32px;
+}
+.logo { grid-column: 2; grid-row: 1; justify-self: center; }
+.encabezado .buscador {
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+  max-width: 300px;
+  border: 0;
+  border-bottom: 2px solid var(--tinta);
+  border-radius: 0;
+  background: transparent;
+}
+.encabezado .buscador:focus-within { box-shadow: none; border-bottom-color: var(--cobalto); }
+.encabezado .buscador input { padding: 0 4px; }
+.encabezado .buscador button { order: -1; width: 32px; background: transparent; justify-items: start; }
+.acciones { grid-column: 3; grid-row: 1; justify-self: end; margin-left: 0; }
+.mini-carrito {
+  border: 0;
+  border-radius: 10px;
+  background: var(--amarillo);
+}
+.mini-carrito:hover { background: #E8B520; }
+.carrito-contador { background: var(--tinta); color: var(--amarillo); }
+
+.menu { border-top: 0; border-bottom: 1px solid var(--linea); }
+.menu .contenedor { justify-content: center; }
+.menu-nota { display: none; }
+.menu ul { gap: 6px; }
+.menu a {
+  line-height: 34px;
+  padding: 0 18px;
+  border-radius: 17px;
+  transition: background 0.25s, color 0.25s;
+}
+.menu a::after { display: none; }
+.menu a:hover { background: var(--papel-oscuro); }
+.menu a.activo { background: var(--cobalto); color: var(--blanco); }
+
+.etiqueta {
+  display: inline-flex;
+  gap: 8px;
+  padding: 5px 12px;
+  border: 1px solid var(--tinta);
+  border-radius: 6px;
+  background: var(--blanco);
+  font-size: 13px;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--tinta);
+  width: fit-content;
+  align-self: flex-start;
+}
+.etiqueta::before {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--amarillo);
+  box-shadow: 0 0 0 1px var(--tinta);
+}
+.banner-texto .etiqueta, .llamada .etiqueta { color: var(--tinta); }
+
+.beneficios {
+  margin-top: 28px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--amarillo);
+}
+.beneficios li,
+.beneficios li:first-child {
+  justify-content: center;
+  padding: 0 16px;
+  border-left: 0;
+}
+.beneficios img {
+  box-sizing: border-box;
+  width: 44px;
+  height: 44px;
+  padding: 9px;
+  border-radius: 50%;
+  background: var(--blanco);
+}
+.beneficios p { color: rgba(22, 24, 29, 0.75); }
+
+.pie {
+  background: var(--papel-oscuro);
+  color: var(--tinta);
+  border-top: 6px solid var(--cobalto);
+}
+.pie .frase em { color: var(--cobalto); }
+.columnas { border-top-color: var(--linea); }
+.pie p { color: var(--gris); }
+.pie h3 { color: var(--cobalto); }
+.pie a { color: var(--tinta); }
+.pie a:hover { color: var(--cobalto); }
+
 @media (max-width: 992px) {
   .barra .barra-horario { display: none; }
 
@@ -1024,7 +1096,6 @@ main .datos { list-style: none; padding: 0; margin: 0; }
   .cuenta { min-width: 44px; min-height: 44px; justify-content: center; }
   .boton-menu { display: grid; }
 
-  /* Menú a pantalla completa */
   .menu {
     position: fixed;
     inset: 0;
@@ -1085,9 +1156,6 @@ main .datos { list-style: none; padding: 0; margin: 0; }
   .cabecera h1, .cabecera p:last-child { position: relative; z-index: 1; max-width: 70%; }
 }
 
-/* ==========================================================
-   Celular: hasta 600 px
-   ========================================================== */
 @media (max-width: 600px) {
   h1 { font-size: 32px; }
   h2 { font-size: 24px; }
@@ -1125,14 +1193,12 @@ main .datos { list-style: none; padding: 0; margin: 0; }
   .metodos { grid-template-columns: 1fr; }
   .panel { flex-direction: column; align-items: flex-start; }
 
-  /* Filtros en una fila que se desliza */
   .filtros { flex-wrap: nowrap; overflow-x: auto; margin-right: -20px; padding-right: 20px; scrollbar-width: none; }
   .filtros li { flex-shrink: 0; }
 
   .grupo-titulo { grid-template-columns: 40px 1fr; }
   .grupo-titulo p:last-child { grid-column: 1 / -1; text-align: left; }
 
-  /* Carrito como lista */
   .tabla thead { display: none; }
   .tabla, .tabla tbody, .tabla tr, .tabla td { display: block; width: 100%; }
   .tabla tr { padding: 12px 0; border-bottom: 1px solid var(--linea); }
@@ -1150,12 +1216,37 @@ main .datos { list-style: none; padding: 0; margin: 0; }
   .cabecera h1, .cabecera p:last-child { max-width: none; }
   .mapa { height: 320px; }
 
-  /* Enlaces del pie más fáciles de tocar */
   .pie li { margin-bottom: 0; }
   .pie li a { display: inline-flex; align-items: center; min-height: 44px; }
   .cuenta .btn-salir { display: inline-flex; align-items: center; min-height: 44px; }
 
-  /* Verificador más compacto */
   .compatible { gap: 14px; padding: 18px; }
   .compatible > div > p { display: none; }
+}
+
+@media (max-width: 992px) {
+  .encabezado .contenedor { grid-template-columns: auto 1fr; }
+  .logo { grid-column: 1; justify-self: start; }
+  .acciones { grid-column: 2; }
+  .menu .contenedor { justify-content: flex-start; }
+  .menu ul { gap: 4px; }
+  .menu a { padding: 0; border-radius: 0; line-height: 64px; }
+  .menu a:hover { background: none; }
+  .menu a.activo { background: none; color: var(--cobalto); }
+  .menu .buscador-menu { border: 1px solid var(--tinta); border-radius: 22px; background: var(--blanco); }
+  .menu .buscador-menu button { background: var(--amarillo); }
+  .barra .barra-horario + p::before { display: none; }
+}
+
+@media (max-width: 600px) {
+  .barra p + p::before { margin: 0 12px; }
+  .beneficios { padding: 0 18px; margin-top: 20px; }
+  .beneficios li, .beneficios li:first-child {
+    justify-content: flex-start;
+    padding: 0;
+    border-bottom: 1px solid rgba(22, 24, 29, 0.15);
+  }
+  .beneficios li:last-child { border-bottom: 0; }
+  .barra a { display: inline-flex; align-items: center; min-height: 40px; }
+  .perfil li a, .enlace { display: inline-flex; align-items: center; min-height: 44px; }
 }
