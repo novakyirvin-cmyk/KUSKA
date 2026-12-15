@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | KUSKA</title>
+  <meta name="description" content="Escríbenos para cotizaciones, dudas de compatibilidad o garantías.">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
+  <!-- Fuentes: Fraunces y IBM Plex Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <div class="barra">
+    <div class="contenedor">
+      <p>Envíos a Tacna, Moquegua e Ilo</p>
+      <p class="barra-horario"><img src="img/iconos/reloj-claro.svg" alt="" width="16" height="16"> Lun a vie 9:30 – 19:30 · Sáb 10:00 – 14:00</p>
+      <p><img src="img/iconos/telefono-claro.svg" alt="" width="16" height="16"> 999 000 111</p>
+    </div>
+  </div>
+
+  <!-- Encabezado -->
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt="KUSKA, tecnología en Tacna" width="182" height="50"></a>
+
+      <form class="buscador" action="tienda.html" role="search">
+        <label class="texto-oculto" for="buscar">Buscar productos</label>
+        <input id="buscar" type="search" name="q" placeholder="Busca monitor, SSD, Ryzen...">
+        <button type="submit"><img src="img/iconos/buscar.svg" alt="Buscar" width="20" height="20"></button>
+      </form>
+
+      <div class="acciones">
+        <a class="cuenta solo-sin-sesion" href="login.html"><img src="img/iconos/usuario.svg" alt="" width="20" height="20"> <span>Ingresar</span></a>
+        <p class="cuenta solo-con-sesion"><span class="estado-sesion">Invitado</span> <a class="btn-salir" href="#">Salir</a></p>
+
+        <a class="mini-carrito" href="carrito.html" aria-label="Ver carrito">
+          <img src="img/iconos/carrito.svg" alt="" width="22" height="22">
+          <span class="carrito-contador">0</span>
+          <span class="total-encabezado">S/ 0.00</span>
+        </a>
+
+        <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu">
+          <img src="img/iconos/menu.svg" alt="" width="22" height="22">
+          <span class="texto-oculto">Abrir menú</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú -->
+  <nav class="menu" id="menu" aria-label="Principal">
+    <div class="contenedor">
+      <form class="buscador buscador-menu" action="tienda.html" role="search">
+        <label class="texto-oculto" for="buscar-menu">Buscar productos</label>
+        <input id="buscar-menu" type="search" name="q" placeholder="Busca monitor, SSD, Ryzen...">
+        <button type="submit"><img src="img/iconos/buscar.svg" alt="Buscar" width="20" height="20"></button>
+      </form>
+      <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="tienda.html">Tienda</a></li>
+          <li><a href="carrito.html">Carrito</a></li>
+          <li><a href="login.html">Mi cuenta</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html" class="activo">Contacto</a></li>
+      </ul>
+      <p class="menu-nota">Tecnología para estudiar, trabajar y crear</p>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Cabecera de la página -->
+    <section class="cabecera">
+      <div class="contenedor">
+        <p class="etiqueta">Contacto</p>
+        <h1>Cuéntanos qué <em>necesitas</em></h1>
+        <p>Cotizaciones, dudas de compatibilidad o garantías. Respondemos en un día hábil.</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor dos-columnas">
+
+        <!-- Formulario de consulta -->
+        <!-- Formspree: pon aquí tu dirección, por ejemplo action="https://formspree.io/f/tu-codigo" -->
+        <form id="form-consulta" class="caja" action="" method="post">
+          <h2>Envíanos tu consulta</h2>
+          <p class="campo">
+            <label for="c-nombre">Nombre</label>
+            <input id="c-nombre" type="text" name="nombre" autocomplete="name" required>
+          </p>
+          <p class="campo">
+            <label for="c-correo">Correo</label>
+            <input id="c-correo" type="email" name="correo" autocomplete="email" required>
+          </p>
+          <p class="campo">
+            <label for="c-mensaje">Mensaje</label>
+            <textarea id="c-mensaje" name="mensaje" rows="5" required placeholder="Ej.: Necesito 10 computadoras para un aula de cómputo."></textarea>
+          </p>
+          <button class="boton" type="submit">Enviar consulta</button>
+          <p id="msg-consulta"></p>
+        </form>
+
+        <!-- Datos -->
+        <ul class="contactos">
+          <li><img src="img/iconos/telefono.svg" alt="" width="24" height="24"> <div><h3>Teléfono</h3> <p>999 000 111 (número de ejemplo)</p></div></li>
+          <li><img src="img/iconos/correo.svg" alt="" width="24" height="24"> <div><h3>Correo</h3> <p>hola@kuska.example</p></div></li>
+          <li><img src="img/iconos/ubicacion.svg" alt="" width="24" height="24"> <div><h3>Tienda y taller</h3> <p>Av. San Martín 820, Cercado de Tacna (referencial)</p></div></li>
+          <li><img src="img/iconos/calendario.svg" alt="" width="24" height="24"> <div><h3>Horario</h3> <p>Lun a vie 9:30 – 19:30 · Sáb 10:00 – 14:00</p></div></li>
+          <li><img src="img/iconos/herramienta.svg" alt="" width="24" height="24"> <div><h3>Garantías</h3> <p>Trae el equipo y tu comprobante. Diagnóstico en 48 horas.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="pie">
+    <div class="contenedor">
+      <p class="frase">Kuska quiere decir <em>juntos</em>. Así armamos cada equipo.</p>
+
+      <div class="columnas">
+        <!-- Empresa -->
+        <div>
+          <img class="logo-pie" src="img/logo-claro.svg" alt="KUSKA" width="182" height="50">
+          <p>Componentes y monitores originales para estudiar, trabajar y crear. Tienda y servicio técnico en Tacna.</p>
+        </div>
+
+        <!-- Enlaces -->
+        <div>
+          <h3>Navega</h3>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="carrito.html">Carrito</a></li>
+            <li><a href="pago.html">Pago</a></li>
+            <li><a href="login.html">Mi cuenta</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Contacto -->
+        <div>
+          <h3>Contacto</h3>
+          <ul class="datos">
+            <li><img src="img/iconos/ubicacion-claro.svg" alt="" width="18" height="18"> Av. San Martín 820, Cercado de Tacna (referencial)</li>
+            <li><img src="img/iconos/telefono-claro.svg" alt="" width="18" height="18"> 999 000 111</li>
+            <li><img src="img/iconos/correo-claro.svg" alt="" width="18" height="18"> hola@kuska.example</li>
+            <li><img src="img/iconos/reloj-claro.svg" alt="" width="18" height="18"> Lun a vie 9:30 – 19:30 · Sáb 10:00 – 14:00</li>
+          </ul>
+        </div>
+
+        <!-- Medios de pago -->
+        <div>
+          <h3>Medios de pago</h3>
+          <p class="pagos">
+            <img src="img/iconos/yape.png" alt="Yape" width="44" height="44">
+            <img src="img/iconos/plin.png" alt="Plin" width="44" height="44">
+            <span class="visa"><img src="img/iconos/visa.svg" alt="Visa" width="62" height="20"></span>
+          </p>
+          <p>Pagos simulados: la tienda es parte de un proyecto escolar.</p>
+
+          <!-- Redes sociales (activar cuando existan)
+          <h3>Síguenos</h3>
+          <p class="redes">
+            <a href="https://www.facebook.com/TU-PAGINA">Facebook</a>
+            <a href="https://www.instagram.com/TU-CUENTA">Instagram</a>
+            <a href="https://www.tiktok.com/@TU-CUENTA">TikTok</a>
+          </p>
+          -->
+        </div>
+      </div>
+
+      <p class="legal">© 2026 KUSKA · Empresa ficticia creada para el curso de EPT de 5.° de secundaria. No se cobra dinero real.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/kuska.js"></script>
+  <script src="tienda.js"></script>
+</body>
+</html>

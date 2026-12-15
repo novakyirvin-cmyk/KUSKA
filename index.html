@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KUSKA | Tecnología para estudiar, trabajar y crear en Tacna</title>
+  <meta name="description" content="Tienda de componentes y monitores en Tacna: procesadores, placas, memorias, SSD y tarjetas de video con compatibilidad revisada.">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
+  <!-- Fuentes: Fraunces y IBM Plex Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <div class="barra">
+    <div class="contenedor">
+      <p>Envíos a Tacna, Moquegua e Ilo</p>
+      <p class="barra-horario"><img src="img/iconos/reloj-claro.svg" alt="" width="16" height="16"> Lun a vie 9:30 – 19:30 · Sáb 10:00 – 14:00</p>
+      <p><img src="img/iconos/telefono-claro.svg" alt="" width="16" height="16"> 999 000 111</p>
+    </div>
+  </div>
+
+  <!-- Encabezado -->
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt="KUSKA, tecnología en Tacna" width="182" height="50"></a>
+
+      <form class="buscador" action="tienda.html" role="search">
+        <label class="texto-oculto" for="buscar">Buscar productos</label>
+        <input id="buscar" type="search" name="q" placeholder="Busca monitor, SSD, Ryzen...">
+        <button type="submit"><img src="img/iconos/buscar.svg" alt="Buscar" width="20" height="20"></button>
+      </form>
+
+      <div class="acciones">
+        <a class="cuenta solo-sin-sesion" href="login.html"><img src="img/iconos/usuario.svg" alt="" width="20" height="20"> <span>Ingresar</span></a>
+        <p class="cuenta solo-con-sesion"><span class="estado-sesion">Invitado</span> <a class="btn-salir" href="#">Salir</a></p>
+
+        <a class="mini-carrito" href="carrito.html" aria-label="Ver carrito">
+          <img src="img/iconos/carrito.svg" alt="" width="22" height="22">
+          <span class="carrito-contador">0</span>
+          <span class="total-encabezado">S/ 0.00</span>
+        </a>
+
+        <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu">
+          <img src="img/iconos/menu.svg" alt="" width="22" height="22">
+          <span class="texto-oculto">Abrir menú</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú -->
+  <nav class="menu" id="menu" aria-label="Principal">
+    <div class="contenedor">
+      <form class="buscador buscador-menu" action="tienda.html" role="search">
+        <label class="texto-oculto" for="buscar-menu">Buscar productos</label>
+        <input id="buscar-menu" type="search" name="q" placeholder="Busca monitor, SSD, Ryzen...">
+        <button type="submit"><img src="img/iconos/buscar.svg" alt="Buscar" width="20" height="20"></button>
+      </form>
+      <ul>
+          <li><a href="index.html" class="activo">Inicio</a></li>
+          <li><a href="tienda.html">Tienda</a></li>
+          <li><a href="carrito.html">Carrito</a></li>
+          <li><a href="login.html">Mi cuenta</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <p class="menu-nota">Tecnología para estudiar, trabajar y crear</p>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Banner principal -->
+    <section class="banner">
+      <div class="banner-contenido">
+        <div class="banner-texto">
+          <p class="etiqueta">Tacna · Temporada 2026</p>
+          <h1>Tecnología que <em>trabaja contigo</em></h1>
+          <p>Componentes y monitores originales para el colegio, la oficina o tu estudio. Revisamos que todo sea compatible antes de que pagues.</p>
+          <p class="botones">
+            <a class="boton" href="tienda.html">Ver la tienda</a>
+            <a class="boton boton-borde" href="#perfiles">Elegir por uso</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="contenedor">
+      <ul class="beneficios">
+        <li><img src="img/iconos/envio.svg" alt="" width="28" height="28"><p><strong>Envío en 24 h</strong> Tacna, Moquegua e Ilo</p></li>
+        <li><img src="img/iconos/garantia.svg" alt="" width="28" height="28"><p><strong>Garantía de marca</strong> con boleta o factura</p></li>
+        <li><img src="img/iconos/soporte.svg" alt="" width="28" height="28"><p><strong>Te asesoramos</strong> antes y después</p></li>
+        <li><img src="img/iconos/candado.svg" alt="" width="28" height="28"><p><strong>Pago seguro</strong> Yape, Plin y Visa</p></li>
+      </ul>
+    </section>
+
+    <!-- Elegir por uso -->
+    <section class="seccion" id="perfiles">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <p class="etiqueta">Elige por uso</p>
+          <h2>No necesitas saber de hardware, <em>solo para qué la usarás</em></h2>
+        </div>
+        <div class="perfiles">
+          <article class="perfil">
+            <p class="numero">01</p>
+            <img src="img/iconos/estudiante.svg" alt="" width="36" height="36">
+            <h3>Para estudiar</h3>
+            <p>Clases virtuales, trabajos y programación sin que la PC se cuelgue a medio examen.</p>
+            <ul>
+              <li><a href="tienda.html#cpu-ryzen5-8600g">Ryzen 5 8600G</a> <span>S/ 767.36</span></li>
+              <li><a href="tienda.html#placa-prime-b650m-f">PRIME B650M-F</a> <span>S/ 369.60</span></li>
+              <li><a href="tienda.html#monitor-asus-va279hg">VA279HG 27"</a> <span>S/ 404.80</span></li>
+            </ul>
+          </article>
+          <article class="perfil">
+            <p class="numero">02</p>
+            <img src="img/iconos/oficina.svg" alt="" width="36" height="36">
+            <h3>Para la oficina</h3>
+            <p>Equipos estables para hojas de cálculo, sistemas contables y muchas pestañas abiertas.</p>
+            <ul>
+              <li><a href="tienda.html#cpu-core-i5-14400">Core i5-14400</a> <span>S/ 876.48</span></li>
+              <li><a href="tienda.html#placa-prime-b760m-k-d4">PRIME B760M-K D4</a> <span>S/ 387.20</span></li>
+              <li><a href="tienda.html#ssd-wd-sn3000-1tb">WD Green SN3000 1 TB</a> <span>S/ 686.40</span></li>
+            </ul>
+          </article>
+          <article class="perfil">
+            <p class="numero">03</p>
+            <img src="img/iconos/creador.svg" alt="" width="36" height="36">
+            <h3>Para crear</h3>
+            <p>Edición de video, diseño y fotografía con color fiel y espacio para tus proyectos.</p>
+            <ul>
+              <li><a href="tienda.html#video-gigabyte-rtx5060">RTX 5060 Eagle OC</a> <span>S/ 1865.60</span></li>
+              <li><a href="tienda.html#monitor-asus-pa329crv">ProArt PA329CRV 31.5"</a> <span>S/ 2509.76</span></li>
+              <li><a href="tienda.html#ssd-kingston-xs1000-1tb">XS1000 1 TB externo</a> <span>S/ 686.40</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorías -->
+    <section class="seccion papel">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <p class="etiqueta">Categorías</p>
+          <h2>Siete secciones, <em>18 productos elegidos a mano</em></h2>
+        </div>
+        <ul class="categorias">
+          <li class="grande">
+            <a href="tienda.html#procesadores">
+              <img src="img/iconos/procesador.svg" alt="" width="32" height="32">
+              <strong>Procesadores</strong>
+              <span class="texto">Ryzen e Intel Core para AM4, AM5 y LGA1700.</span>
+              <span class="cantidad">3 productos</span>
+              <img class="foto" src="img/productos/ryzen-7-5700x.webp" alt="" width="250" height="250" loading="lazy">
+            </a>
+          </li>
+          <li>
+            <a href="tienda.html#placas">
+              <img src="img/iconos/placa.svg" alt="" width="32" height="32">
+              <strong>Placas madre</strong>
+              <span class="texto">Micro-ATX con memoria DDR4 o DDR5.</span>
+              <span class="cantidad">4 productos</span>
+            </a>
+          </li>
+          <li>
+            <a href="tienda.html#memorias">
+              <img src="img/iconos/ram.svg" alt="" width="32" height="32">
+              <strong>Memorias RAM</strong>
+              <span class="texto">Módulos de 16 GB DDR4 y DDR5.</span>
+              <span class="cantidad">2 productos</span>
+            </a>
+          </li>
+          <li>
+            <a href="tienda.html#almacenamiento">
+              <img src="img/iconos/almacenamiento.svg" alt="" width="32" height="32">
+              <strong>Almacenamiento</strong>
+              <span class="texto">SSD NVMe, disco duro y SSD externo.</span>
+              <span class="cantidad">3 productos</span>
+            </a>
+          </li>
+          <li>
+            <a href="tienda.html#video">
+              <img src="img/iconos/video.svg" alt="" width="32" height="32">
+              <strong>Tarjetas de video</strong>
+              <span class="texto">GeForce para diseño, edición y juegos.</span>
+              <span class="cantidad">2 productos</span>
+            </a>
+          </li>
+          <li>
+            <a href="tienda.html#fuentes">
+              <img src="img/iconos/fuente.svg" alt="" width="32" height="32">
+              <strong>Fuentes de poder</strong>
+              <span class="texto">650 y 850 W certificadas 80 PLUS.</span>
+              <span class="cantidad">2 productos</span>
+            </a>
+          </li>
+          <li>
+            <a href="tienda.html#monitores">
+              <img src="img/iconos/monitor.svg" alt="" width="32" height="32">
+              <strong>Monitores</strong>
+              <span class="texto">De 27" para oficina a 4K para color.</span>
+              <span class="cantidad">2 productos</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Destacados -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="titulo-seccion con-enlace">
+          <div>
+            <p class="etiqueta">Destacados</p>
+            <h2>Lo que más nos piden <em>este mes</em></h2>
+          </div>
+          <a class="enlace" href="tienda.html">Ver todo el catálogo <img src="img/iconos/flecha.svg" alt="" width="18" height="18"></a>
+        </div>
+        <div class="productos">
+          <article class="producto" id="monitor-asus-va279hg" data-id="monitor-asus-va279hg" data-nombre="Monitor ASUS VA279HG 27&quot; Full HD 120 Hz" data-precio="404.80" data-stock="2" data-categoria="monitor">
+            <img src="img/productos/asus-va279hg.webp" alt="Monitor ASUS VA279HG 27&quot; Full HD 120 Hz" width="250" height="250" loading="lazy">
+            <p class="marca">ASUS <span>Monitor</span></p>
+            <h3>VA279HG 27"</h3>
+            <p class="detalle">27" · Full HD · 120 Hz · IPS</p>
+            <p class="precio">S/ 404.80</p>
+            <p class="stock"></p>
+            <button class="boton btn-agregar" type="button">Agregar al carrito</button>
+          </article>
+          <article class="producto" id="cpu-ryzen5-8600g" data-id="cpu-ryzen5-8600g" data-nombre="AMD Ryzen 5 8600G" data-precio="767.36" data-stock="3" data-categoria="procesador" data-socket="AM5">
+            <img src="img/productos/ryzen-5-8600g.webp" alt="AMD Ryzen 5 8600G" width="250" height="250" loading="lazy">
+            <p class="marca">AMD <span>Procesador</span></p>
+            <h3>Ryzen 5 8600G</h3>
+            <p class="detalle">6 núcleos · gráficos Radeon 760M · AM5</p>
+            <p class="precio">S/ 767.36</p>
+            <p class="stock"></p>
+            <button class="boton btn-agregar" type="button">Agregar al carrito</button>
+          </article>
+          <article class="producto" id="ssd-kingston-xs1000-1tb" data-id="ssd-kingston-xs1000-1tb" data-nombre="Kingston XS1000 1 TB SSD externo" data-precio="686.40" data-stock="2" data-categoria="almacenamiento">
+            <img src="img/productos/kingston-xs1000-1tb.webp" alt="Kingston XS1000 1 TB SSD externo" width="250" height="250" loading="lazy">
+            <p class="marca">Kingston <span>Almacenamiento</span></p>
+            <h3>XS1000 1 TB externo</h3>
+            <p class="detalle">Externo · USB-C 3.2 Gen 2 · bolsillo</p>
+            <p class="precio">S/ 686.40</p>
+            <p class="stock"></p>
+            <button class="boton btn-agregar" type="button">Agregar al carrito</button>
+          </article>
+          <article class="producto" id="cpu-ryzen7-5700x" data-id="cpu-ryzen7-5700x" data-nombre="AMD Ryzen 7 5700X" data-precio="901.12" data-stock="2" data-categoria="procesador" data-socket="AM4">
+            <img src="img/productos/ryzen-7-5700x.webp" alt="AMD Ryzen 7 5700X" width="250" height="250" loading="lazy">
+            <p class="marca">AMD <span>Procesador</span></p>
+            <h3>Ryzen 7 5700X</h3>
+            <p class="detalle">8 núcleos · hasta 4.6 GHz · AM4</p>
+            <p class="precio">S/ 901.12</p>
+            <p class="stock"></p>
+            <button class="boton btn-agregar" type="button">Agregar al carrito</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section class="seccion papel">
+      <div class="contenedor dos-iguales">
+        <div>
+          <p class="etiqueta">Preguntas frecuentes</p>
+          <h2>Lo que nos preguntan <em>en el mostrador</em></h2>
+          <blockquote class="cita">
+            <p>Antes de venderte una placa te preguntamos qué procesador tienes. Preferimos perder una venta a que te lleves una pieza que no encaja.</p>
+            <footer>Equipo de servicio técnico</footer>
+          </blockquote>
+        </div>
+        <div class="preguntas">
+          <details open>
+            <summary>¿Cómo sé si una placa es compatible con mi procesador? <img src="img/iconos/mas.svg" alt="" width="20" height="20"></summary>
+            <p>Mira el socket: AM4, AM5 o LGA1700. El procesador y la placa deben tener el mismo. Si los agregas al carrito, la tienda te avisa si coinciden.</p>
+          </details>
+          <details>
+            <summary>¿DDR4 o DDR5? <img src="img/iconos/mas.svg" alt="" width="20" height="20"></summary>
+            <p>Depende de la placa. Cada placa admite un solo tipo de memoria y lo indicamos en su ficha. No se pueden mezclar.</p>
+          </details>
+          <details>
+            <summary>¿Puedo recoger mi pedido en la tienda? <img src="img/iconos/mas.svg" alt="" width="20" height="20"></summary>
+            <p>Sí. Cuando el pago se confirma, preparamos tu pedido y te avisamos para que lo recojas en el Cercado de Tacna.</p>
+          </details>
+          <details>
+            <summary>¿Arman la computadora? <img src="img/iconos/mas.svg" alt="" width="20" height="20"></summary>
+            <p>Sí. Si compras procesador, placa y memoria juntos, el armado y la instalación del sistema son gratuitos.</p>
+          </details>
+          <details>
+            <summary>¿Qué pasa si el producto falla? <img src="img/iconos/mas.svg" alt="" width="20" height="20"></summary>
+            <p>Tráelo con tu comprobante. Lo revisamos en 48 horas y, si es falla de fábrica, gestionamos la garantía con la marca.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Llamada a la acción -->
+  <section class="llamada">
+    <div class="contenedor">
+      <div>
+        <p class="etiqueta">Colegios, academias y oficinas</p>
+        <h2>¿Equipas un aula o una oficina? <em>Cotizamos por volumen.</em></h2>
+      </div>
+      <div>
+        <p>Dinos cuántas computadoras necesitas y para qué las usarán. Te enviamos dos o tres opciones con precio cerrado.</p>
+        <a class="boton boton-oscuro" href="contacto.html">Pedir cotización <img src="img/iconos/flecha-claro.svg" alt="" width="18" height="18"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer class="pie">
+    <div class="contenedor">
+      <p class="frase">Kuska quiere decir <em>juntos</em>. Así armamos cada equipo.</p>
+
+      <div class="columnas">
+        <!-- Empresa -->
+        <div>
+          <img class="logo-pie" src="img/logo-claro.svg" alt="KUSKA" width="182" height="50">
+          <p>Componentes y monitores originales para estudiar, trabajar y crear. Tienda y servicio técnico en Tacna.</p>
+        </div>
+
+        <!-- Enlaces -->
+        <div>
+          <h3>Navega</h3>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="carrito.html">Carrito</a></li>
+            <li><a href="pago.html">Pago</a></li>
+            <li><a href="login.html">Mi cuenta</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Contacto -->
+        <div>
+          <h3>Contacto</h3>
+          <ul class="datos">
+            <li><img src="img/iconos/ubicacion-claro.svg" alt="" width="18" height="18"> Av. San Martín 820, Cercado de Tacna (referencial)</li>
+            <li><img src="img/iconos/telefono-claro.svg" alt="" width="18" height="18"> 999 000 111</li>
+            <li><img src="img/iconos/correo-claro.svg" alt="" width="18" height="18"> hola@kuska.example</li>
+            <li><img src="img/iconos/reloj-claro.svg" alt="" width="18" height="18"> Lun a vie 9:30 – 19:30 · Sáb 10:00 – 14:00</li>
+          </ul>
+        </div>
+
+        <!-- Medios de pago -->
+        <div>
+          <h3>Medios de pago</h3>
+          <p class="pagos">
+            <img src="img/iconos/yape.png" alt="Yape" width="44" height="44">
+            <img src="img/iconos/plin.png" alt="Plin" width="44" height="44">
+            <span class="visa"><img src="img/iconos/visa.svg" alt="Visa" width="62" height="20"></span>
+          </p>
+          <p>Pagos simulados: la tienda es parte de un proyecto escolar.</p>
+
+          <!-- Redes sociales (activar cuando existan)
+          <h3>Síguenos</h3>
+          <p class="redes">
+            <a href="https://www.facebook.com/TU-PAGINA">Facebook</a>
+            <a href="https://www.instagram.com/TU-CUENTA">Instagram</a>
+            <a href="https://www.tiktok.com/@TU-CUENTA">TikTok</a>
+          </p>
+          -->
+        </div>
+      </div>
+
+      <p class="legal">© 2026 KUSKA · Empresa ficticia creada para el curso de EPT de 5.° de secundaria. No se cobra dinero real.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/kuska.js"></script>
+  <script src="tienda.js"></script>
+</body>
+</html>
