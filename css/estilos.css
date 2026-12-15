@@ -1021,6 +1021,7 @@ main .datos { list-style: none; padding: 0; margin: 0; }
   .encabezado .buscador { display: none; }
   .menu .buscador-menu { display: flex; width: 100%; max-width: none; flex: none; }
   .cuenta span:not(.estado-sesion) { display: none; }
+  .cuenta { min-width: 44px; min-height: 44px; justify-content: center; }
   .boton-menu { display: grid; }
 
   /* Menú a pantalla completa */
@@ -1148,4 +1149,13 @@ main .datos { list-style: none; padding: 0; margin: 0; }
   .cabecera::after { width: 96px; height: 96px; right: 30px; margin-top: -130px; top: 30%; }
   .cabecera h1, .cabecera p:last-child { max-width: none; }
   .mapa { height: 320px; }
+
+  /* Enlaces del pie más fáciles de tocar */
+  .pie li { margin-bottom: 0; }
+  .pie li a { display: inline-flex; align-items: center; min-height: 44px; }
+  .cuenta .btn-salir { display: inline-flex; align-items: center; min-height: 44px; }
+
+  /* Verificador más compacto */
+  .compatible { gap: 14px; padding: 18px; }
+  .compatible > div > p { display: none; }
 }
